@@ -6,7 +6,7 @@ import random
 x = int(input("Enter a whole number between 1 to 100: "))
 
 y = random.randint(1, 100)
-
+print(y)
 
 if(x == y):
     print("x and y are equal to each other.")
